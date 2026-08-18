@@ -1,22 +1,22 @@
-import { createApp } from 'vue';
-import { createPinia } from 'pinia';
-import PrimeVue from 'primevue/config';
-import { definePreset } from '@primeuix/themes';
-import Aura from '@primeuix/themes/aura';
+import { createApp } from 'vue'
+import { createPinia } from 'pinia'
+import PrimeVue from 'primevue/config'
+import { definePreset } from '@primevue/themes'
+import Aura from '@primevue/themes/aura'
 
-import 'primeicons/primeicons.css';
-import './style.css';
-import App from './App.vue';
-import { router } from './router';
+import 'primeicons/primeicons.css'
+import './style.css'
+import App from './App.vue'
+import { router } from './router'
 
 // Loop's PrimeVue preset. Kept minimal for now; visual customization will
 // happen once Loop's UI is designed.
-const LoopPreset = definePreset(Aura, {});
+const LoopPreset = definePreset(Aura, {})
 
-const app = createApp(App);
+const app = createApp(App)
 
-app.use(createPinia());
-app.use(router);
+app.use(createPinia())
+app.use(router)
 app.use(PrimeVue, {
   theme: {
     preset: LoopPreset,
@@ -26,6 +26,6 @@ app.use(PrimeVue, {
       darkModeSelector: '.dark',
     },
   },
-});
+})
 
-app.mount('#app');
+app.mount('#app')
