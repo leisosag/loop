@@ -1,0 +1,4 @@
+@import 'tailwindcss';
+
+/* Use a manual `.dark` class instead of `prefers-color-scheme` so Tailwind stays in sync with src/composables/useTheme.ts and PrimeVue's darkModeSelector (see main.ts). */
+@custom-variant dark (&:where(.dark, .dark *));
